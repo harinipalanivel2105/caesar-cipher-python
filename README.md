@@ -1,27 +1,29 @@
 # Caesar Cipher in Python
-
-This project implements a Caesar Cipher encryption and decryption tool using Python.
+A simple Python program to encrypt and decrypt text using the Caesar Cipher algorithm.
 
 ## Features
-- Encrypts text using a shift value
-- Decrypts encrypted messages
-- Supports uppercase and lowercase letters
-- Input validation for shift values
+* Encrypt and decrypt text
+* Supports uppercase and lowercase letters
+* Validates shift input (1–25)
+* Easy command-line usage
 
 ## How It Works
-The Caesar Cipher shifts each letter in the text by a fixed number of positions in the alphabet.
+Each letter in the text is shifted by a fixed number of positions. The program encrypts the input and then decrypts it back to the original text.
 
 ## Example
-Encrypted: Pbhentr vf sbhaq va hayvxryl cynprf.  
-Decrypted: Courage is found in unlikely places.
+Enter text: hello
+Enter shift (1-25): 3
+Encrypted: khoor
+Decrypted: hello
 
-## How to Run
-1. Make sure Python is installed
-2. Run the file:
-   python caesar_cipher.py
+## Run
+python caesar_cipher.py
 
-## Skills Used
-- Python functions
-- String manipulation
-- str.maketrans() and translate()
-- Conditional logic
+## Skills
+
+* Python functions
+* String manipulation
+* `str.maketrans()` and `translate()`
+
+## Author
+Harini P
